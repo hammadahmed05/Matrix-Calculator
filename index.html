@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cozy Matrix Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <h1>💖 Cozy 2×2 Matrix Calculator 💖</h1>
+
+  <p class="subtitle">cute • smart • aesthetic</p>
+
+  <div class="container">
+    <div class="matrix card">
+      <h2>✨ Matrix A</h2>
+      <div class="grid" id="A"></div>
+    </div>
+
+    <div class="matrix card">
+      <h2>🌸 Matrix B</h2>
+      <div class="grid" id="B"></div>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="add()">➕ Add</button>
+    <button onclick="subtract()">➖ Subtract</button>
+    <button onclick="multiply()">✖ Multiply</button>
+    <button onclick="transpose()">🔁 Transpose A</button>
+    <button onclick="determinant()">🧠 Determinant</button>
+    <button class="clear" onclick="clearAll()">🧹 Clear</button>
+  </div>
+
+  <div class="result card">
+    <h2>🎀 Result</h2>
+    <div class="grid" id="result"></div>
+    <p id="extra"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
